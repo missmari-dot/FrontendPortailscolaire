@@ -1,0 +1,114 @@
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #2c3e50; // Dark blue/gray background
+
+  .menu-button {
+    margin-right: 16px;
+    color: #ecf0f1; // Light gray/white text
+  }
+
+  .app-title {
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    color: #ecf0f1; // Light gray/white text
+  }
+
+  .spacer {
+    flex: 1 1 auto;
+  }
+
+  .user-menu {
+    .user-button {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #ecf0f1; // Light gray/white text
+
+      mat-icon:first-child {
+        margin-right: 4px;
+      }
+    }
+  }
+}
+
+.sidenav-container {
+  flex: 1;
+  background-color: #f8f9fa; // Light gray background
+}
+
+.sidenav {
+  width: 280px;
+  background-color: #ffffff;
+  border-right: 1px solid #dee2e6;
+
+  mat-nav-list {
+    padding-top: 0;
+
+    h3[matSubheader] {
+      color: #495057; // Dark gray text
+      font-weight: 600;
+      font-size: 14px;
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+
+    a[mat-list-item] {
+      height: 48px;
+      color: #212529; // Dark text
+      border-radius: 0 24px 24px 0;
+      margin-right: 12px;
+      margin-bottom: 4px;
+
+      &:hover {
+        background-color: #e9ecef; // Light gray hover
+      }
+
+      &.active {
+        background-color: #e8f4f8; // Light blue background
+        color: #17a2b8; // Teal color
+
+        mat-icon {
+          color: #17a2b8; // Teal color
+        }
+      }
+
+      mat-icon[matListIcon] {
+        color: #6c757d; // Medium gray icon
+        margin-right: 16px;
+      }
+
+      span {
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+.main-content {
+  background-color: #f8f9fa; // Light gray background
+  min-height: 100%;
+}
+
+.login-container {
+  height: 100vh;
+}
+
+@media (max-width: 768px) {
+  .sidenav {
+    width: 100%;
+  }
+
+  .user-button span {
+    display: none;
+  }
+}
